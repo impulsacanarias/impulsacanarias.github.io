@@ -1,0 +1,77 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#111814">
+<title>Reservar · Movimental</title><meta name="description" content="Entrenamiento personal y readaptación en Los Realejos con Rubén y Marta.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><style>
+.rs{display:grid;gap:clamp(24px,4vw,50px);grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));align-items:start}.rs>*{min-width:0}
+.bk{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3.4vw,36px);box-shadow:0 30px 60px -40px rgba(23,32,27,.4)}
+.bk .pr{display:flex;gap:6px;margin-bottom:22px}.bk .pr i{flex:1;height:4px;border-radius:4px;background:var(--bg2);transition:background .4s}.bk .pr i.on{background:var(--hot)}
+.bs{display:none}.bs.on{display:block;animation:fi .45s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.bs h3{font-size:clamp(22px,3vw,28px);margin-bottom:16px}
+.opts{display:grid;gap:10px}.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;width:100%;padding:16px 18px;border-radius:16px;border:1.5px solid var(--line);background:#fff;font:600 15.5px var(--b);color:var(--ink);cursor:pointer;transition:all .2s}
+.opt::after{content:"";width:20px;height:20px;border-radius:50%;border:2px solid var(--line);flex:none}.opt[aria-pressed=true]{border-color:var(--hot);background:rgba(42,157,143,.07)}.opt[aria-pressed=true]::after{border-color:var(--hot);background:radial-gradient(circle,var(--hot) 45%,transparent 50%)}
+.bk input{width:100%;font:400 16px var(--b);padding:15px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fff;color:var(--ink);outline:none}.bk input:focus{border-color:var(--hot)}
+.bk .nv{display:flex;gap:10px;margin-top:20px}.bk .nv .btn{flex:1}.bk .bkb{background:transparent;border:1.5px solid var(--line);color:var(--ink);flex:0 0 auto!important}
+.bk .ok{font-size:13px;color:var(--mute);margin-top:10px;text-align:center}
+.hr{display:grid;gap:10px}.hr .row{display:flex;justify-content:space-between;gap:10px;padding:16px 0;border-bottom:1px solid var(--line);font-weight:600}.hr .row span:last-child{color:var(--hot)}
+.dayb{display:grid;grid-template-columns:repeat(16,1fr);gap:3px;margin:14px 0 6px}.dayb i{height:26px;border-radius:5px;background:var(--bg2)}.dayb i.o{background:var(--hot)}
+.dayl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
+details{border-top:1px solid #26332c;padding:20px 0}details:last-child{border-bottom:1px solid #26332c}
+summary{cursor:pointer;list-style:none;font:700 clamp(17px,2.2vw,21px) var(--d);letter-spacing:-.01em;display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--lime);font-size:26px;line-height:1;transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}
+details p{color:#9fb0a7;margin:12px 0 0;max-width:62ch}
+</style><style>.fab{display:none}</style></head><body>
+<div class="demo">Demo preparada por <b>Impulsa Canarias</b> para Movimental Entrenamiento. No es la web oficial.</div>
+<header class="nav"><div class="w"><a class="logo" href="index.html">Movi<i>mental</i></a>
+<nav class="links" aria-label="Principal"><a href="entrenamientos.html">Entrenamientos</a><a href="equipo.html">Equipo</a><a href="entrenar-con-cabeza.html">Entrenar con cabeza</a><a href="reservar.html" aria-current="page">Reservar</a></nav>
+<a class="btn p sm" href="reservar.html">Primera sesión</a>
+<button class="burger" aria-label="Abrir menú" id="bg"><span></span><span></span><span></span></button></div></header>
+<div class="menu" id="mn" aria-hidden="true"><button class="x" id="mx" aria-label="Cerrar">×</button><a href="index.html">Inicio</a><a href="entrenamientos.html">Entrenamientos</a><a href="equipo.html">Equipo</a><a href="entrenar-con-cabeza.html">Entrenar con cabeza</a><a href="reservar.html" aria-current="page">Reservar</a><a class="btn l" href="reservar.html">Reservar primera sesión</a></div>
+<main><section class="ph"><div class="w"><div class="k rv">Reservar</div><h1 class="rv">Tu primera <em>sesión.</em></h1><p class="lead rv">Tres preguntas rápidas y te abrimos WhatsApp con el mensaje escrito. Te contestamos para cerrar día y hora.</p></div></section>
+<section style="padding-top:0"><div class="w rs">
+<form class="bk rv" id="bk" novalidate><div class="pr"><i class="on"></i><i></i><i></i></div>
+<div class="bs on" data-s="1"><h3>¿Qué buscas?</h3><div class="opts" data-k="obj"><button type="button" class="opt">Recuperarme de una lesión o dolor</button><button type="button" class="opt">Rendir más en mi deporte</button><button type="button" class="opt">Ponerme en forma</button><button type="button" class="opt">Otra cosa / no lo sé</button></div></div>
+<div class="bs" data-s="2"><h3>¿Cómo prefieres entrenar?</h3><div class="opts" data-k="mod"><button type="button" class="opt">Entrenamiento personal</button><button type="button" class="opt">Grupo reducido</button><button type="button" class="opt">Que me aconsejen</button></div>
+<h3 style="margin-top:22px">¿Mejor por la…?</h3><div class="opts" data-k="fr"><button type="button" class="opt">Mañana (7:00 – 11:30)</button><button type="button" class="opt">Tarde (16:00 – 21:00)</button></div></div>
+<div class="bs" data-s="3"><h3>¿Cómo te llamas?</h3><input type="text" id="nm" placeholder="Tu nombre" autocomplete="given-name"></div>
+<div class="nv"><button type="button" class="btn bkb" id="bb" style="visibility:hidden">Atrás</button><button type="button" class="btn p" id="bn">Siguiente</button><a class="btn p" id="bw" href="#" target="_blank" rel="noopener" style="display:none;background:#1fa855"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>Enviar por WhatsApp</a></div>
+<p class="ok">Se abre WhatsApp con el mensaje escrito. Solo tienes que enviarlo.</p></form>
+<div><div class="k rv">Horario</div><h2 class="rv" style="font-size:clamp(28px,4vw,42px);margin:12px 0 10px">Encuentra tu hueco</h2>
+<div class="rv"><div class="dayb"><i class=""></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class=""></i></div><div class="dayl"><span>6h</span><span>10h</span><span>14h</span><span>18h</span><span>22h</span></div></div>
+<div class="hr rv" style="margin-top:14px"><div class="row"><span>Lunes a viernes · mañana</span><span>7:00 – 11:30</span></div><div class="row"><span>Lunes a viernes · tarde</span><span>16:00 – 21:00</span></div><div class="row"><span>Sábados y domingos</span><span style="color:var(--mute)">Cerrado</span></div></div>
+<div class="card rv" style="margin-top:22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 00-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div style="flex:1"><b>C/ San Isidro, 57</b><br><span style="color:var(--mute)">Los Realejos, Tenerife</span></div><a class="btn o sm" href="https://www.google.com/maps/search/?api=1&query=Movimental+Entrenamiento+Los+Realejos&query_place_id=ChIJ8b4qPQF_agwRKtuhfuQ1KsU" target="_blank" rel="noopener">Cómo llegar</a></div>
+<p class="rv" style="color:var(--mute);margin-top:16px">¿Prefieres llamar? <b style="color:var(--ink)">691 97 59 80</b></p></div>
+</div></section>
+<section class="dark"><div class="w" style="max-width:860px"><div class="sh"><div class="k rv">Preguntas frecuentes</div><h2 class="rv">Antes de venir</h2></div>
+<details class="rv"><summary>¿Necesito experiencia o estar en forma?</summary><p>No. La primera sesión es para conocerte y partir desde donde estés.</p></details>
+<details class="rv"><summary>Tengo una lesión, ¿puedo entrenar?</summary><p>Es justo una de nuestras especialidades. Cuéntanos qué te pasa y adaptamos cada ejercicio.</p></details>
+<details class="rv"><summary>¿Qué tengo que traer?</summary><p>Ropa cómoda, calzado deportivo, agua y una toalla.</p></details>
+<details class="rv"><summary>¿Cuánto cuesta?</summary><p>Depende de si eliges entrenamiento personal o grupo reducido. Escríbenos y te pasamos las tarifas.</p></details>
+</div></section></main>
+<footer><div class="w">
+<div><a class="logo" href="index.html">Movi<i style="font-style:normal;color:var(--hot2)">mental</i></a><p style="margin:12px 0 0;max-width:30ch">Entrenamiento personal y readaptación en Los Realejos.</p></div>
+<div><b>Páginas</b><a href="index.html">Inicio</a><a href="entrenamientos.html">Entrenamientos</a><a href="equipo.html">Equipo</a><a href="entrenar-con-cabeza.html">Entrenar con cabeza</a><a href="reservar.html">Reservar</a></div>
+<div><b>Visítanos</b>C/ San Isidro, 57<br>Los Realejos, Tenerife<a href="https://www.google.com/maps/search/?api=1&query=Movimental+Entrenamiento+Los+Realejos&query_place_id=ChIJ8b4qPQF_agwRKtuhfuQ1KsU" target="_blank" rel="noopener" style="color:var(--hot2);margin-top:6px">Cómo llegar →</a></div>
+<div><b>Horario</b>Lunes a viernes<br>7:00 – 11:30 · 16:00 – 21:00<br>Sábados y domingos, cerrado</div>
+<div class="dn">Movimental · 691 97 59 80 · Demo preparada por Impulsa Canarias. No es la web oficial.</div>
+</div></footer>
+<a class="fab" href="https://wa.me/34691975980?text=Hola%20Movimental%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20la%20primera%20sesi%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+<script>
+(function(){var h=document.querySelector('header.nav'),m=document.getElementById('mn');
+function sc(){h.classList.toggle('sc',scrollY>10)}addEventListener('scroll',sc,{passive:true});sc();
+document.getElementById('bg').onclick=function(){m.classList.add('on');m.setAttribute('aria-hidden','false')};
+document.getElementById('mx').onclick=function(){m.classList.remove('on');m.setAttribute('aria-hidden','true')};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv').forEach(function(el){var s=el.parentElement,i=[].indexOf.call(s.children,el);el.style.transitionDelay=Math.min(i,5)*.07+'s';io.observe(el)});})();
+</script><script>
+(function(){var cur=1,f=document.getElementById('bk'),ss=f.querySelectorAll('.bs'),pr=f.querySelectorAll('.pr i'),bn=document.getElementById('bn'),bb=document.getElementById('bb'),bw=document.getElementById('bw');
+f.querySelectorAll('.opts').forEach(function(g){g.querySelectorAll('.opt').forEach(function(b){b.setAttribute('aria-pressed','false');b.onclick=function(){g.querySelectorAll('.opt').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true')}})});
+function v(k){var b=f.querySelector('[data-k='+k+'] [aria-pressed=true]');return b?b.textContent.trim():''}
+function url(){var n=document.getElementById('nm').value.trim(),t='Hola Movimental'+(n?', soy '+n:'')+'. Me gustaría reservar mi primera sesión.';
+if(v('obj'))t+='\n• Busco: '+v('obj');if(v('mod'))t+='\n• Prefiero: '+v('mod');if(v('fr'))t+='\n• Mejor por la: '+v('fr');return 'https://wa.me/34691975980?text='+encodeURIComponent(t)}
+function show(n){cur=n;ss.forEach(function(s){s.classList.toggle('on',+s.dataset.s===n)});pr.forEach(function(p,i){p.classList.toggle('on',i<n)});bb.style.visibility=n>1?'visible':'hidden';bn.style.display=n<3?'':'none';bw.style.display=n===3?'':'none'}
+bn.onclick=function(){show(cur+1)};bb.onclick=function(){show(cur-1)};bw.onclick=function(){bw.href=url()};f.addEventListener('submit',function(e){e.preventDefault()});
+document.getElementById('nm').addEventListener('input',function(){bw.href=url()});})();
+</script></body></html>

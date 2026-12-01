@@ -1,0 +1,135 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#111814">
+<title>Movimental Entrenamiento · Los Realejos</title><meta name="description" content="Entrenamiento personal y readaptación en Los Realejos con Rubén y Marta.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><style>
+.i3{position:relative;height:420vh;background:var(--deep);color:#fff;margin-top:-64px}
+.i3 .st{position:sticky;top:0;height:100svh;overflow:hidden}
+.i3 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.i3 .glow{position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 55%,rgba(42,157,143,.28),transparent 70%);pointer-events:none}
+.ph3{position:absolute;left:0;right:0;bottom:clamp(70px,13svh,130px);padding-left:var(--g);padding-right:var(--gr);max-width:1160px;margin:0 auto;opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s;pointer-events:none}
+.ph3.on{opacity:1;transform:none;pointer-events:auto}
+.ph3 .k{color:var(--lime)}
+.ph3 h1,.ph3 h2{font-size:clamp(46px,10.5vw,128px);font-weight:800;letter-spacing:-.045em;line-height:.92;margin:14px 0 18px}
+.ph3 h1 em,.ph3 h2 em{font-style:normal;color:var(--lime)}
+.ph3 p{color:#b8c7bf;max-width:44ch;margin:0 0 24px;font-size:clamp(16px,2vw,19px)}
+.ph3 .row{display:flex;gap:10px;flex-wrap:wrap}
+.hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font:600 11px var(--b);letter-spacing:.22em;text-transform:uppercase;color:#7f918a;display:flex;flex-direction:column;align-items:center;gap:8px;transition:opacity .4s}
+.hint i{width:1px;height:34px;background:linear-gradient(var(--lime),transparent);animation:hn 1.8s infinite}
+@keyframes hn{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.bar3{position:absolute;left:var(--g);right:var(--gr);top:calc(84px + env(safe-area-inset-top,0px));height:2px;background:rgba(255,255,255,.08);border-radius:2px;max-width:1124px;margin:0 auto}.bar3 b{display:block;height:100%;width:0;background:var(--lime);border-radius:2px}
+.i3.no3d{height:auto}.i3.no3d .st{position:relative;height:auto;min-height:92svh}.i3.no3d .ph3{position:relative;opacity:1;transform:none;bottom:auto;padding-block:150px 90px}.i3.no3d .ph3:not(.f),.i3.no3d .hint,.i3.no3d .bar3{display:none}
+.obj{display:grid;gap:12px}
+.ob{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;padding:24px clamp(20px,3vw,32px);border-radius:22px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:transform .3s,background .3s,color .3s}
+.ob:hover{transform:translateX(6px);background:var(--ink);color:#fff}
+.ob b{font:700 clamp(18px,2.6vw,26px) var(--d);letter-spacing:-.02em}.ob span{color:var(--mute);font-size:14px}.ob:hover span{color:#9fb0a7}
+.ob .n{font:700 13px var(--d);color:var(--hot)}.ob .ar{font-size:22px;color:var(--hot)}
+.story{display:grid;gap:clamp(30px,5vw,70px);grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:start}
+.story blockquote{margin:0;font:600 clamp(24px,3.6vw,40px)/1.18 var(--d);letter-spacing:-.025em}
+.story blockquote em{font-style:normal;color:var(--lime)}
+.steps{display:grid;gap:12px}.stp{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:20px 0;border-top:1px solid #26332c}.stp b{font:800 26px var(--d);color:var(--lime)}.stp p{margin:0;color:#c7d3cc}
+.src{font-size:12.5px;color:#7f918a;margin-top:18px}
+.rvw{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.rvw .card{display:flex;flex-direction:column;gap:12px}.st5{color:#e7b416;letter-spacing:3px}.rvw p{color:var(--ink)!important;font:600 18px/1.35 var(--b)}.rvw small{color:var(--mute)}
+.score{display:flex;align-items:baseline;gap:12px}.score b{font:800 clamp(64px,10vw,110px) var(--d);letter-spacing:-.05em;line-height:.9}
+</style></head><body>
+<div class="demo">Demo preparada por <b>Impulsa Canarias</b> para Movimental Entrenamiento. No es la web oficial.</div>
+<header class="nav dark"><div class="w"><a class="logo" href="index.html">Movi<i>mental</i></a>
+<nav class="links" aria-label="Principal"><a href="entrenamientos.html">Entrenamientos</a><a href="equipo.html">Equipo</a><a href="entrenar-con-cabeza.html">Entrenar con cabeza</a><a href="reservar.html">Reservar</a></nav>
+<a class="btn p sm" href="reservar.html">Primera sesión</a>
+<button class="burger" aria-label="Abrir menú" id="bg"><span></span><span></span><span></span></button></div></header>
+<div class="menu" id="mn" aria-hidden="true"><button class="x" id="mx" aria-label="Cerrar">×</button><a href="index.html" aria-current="page">Inicio</a><a href="entrenamientos.html">Entrenamientos</a><a href="equipo.html">Equipo</a><a href="entrenar-con-cabeza.html">Entrenar con cabeza</a><a href="reservar.html">Reservar</a><a class="btn l" href="reservar.html">Reservar primera sesión</a></div>
+<main><section class="i3" id="i3" aria-label="Movimental"><div class="st">
+<canvas id="cv" aria-hidden="true"></canvas><div class="glow"></div><div class="bar3"><b id="pb"></b></div>
+<div class="ph3 f on" data-a="0" data-b=".3"><div class="k">Los Realejos · Entrenamiento personal</div><h1>Muévete<br><em>mejor.</em></h1><p>Volver a moverte tras una lesión, rendir más en tu deporte o ponerte en forma. Con Rubén y Marta a tu lado.</p></div>
+<div class="ph3" data-a=".34" data-b=".64"><div class="k">Nuestro método</div><h2>Entrena<br>con <em>cabeza.</em></h2><p>Primero entendemos tu cuerpo. Después, un plan a tu medida. Y te explicamos el porqué de cada ejercicio.</p></div>
+<div class="ph3" data-a=".68" data-b="1.1"><div class="k">5,0 en Google</div><h2>Un sitio donde<br><em>apetece volver.</em></h2><div class="row"><a class="btn l" href="reservar.html">Reservar primera sesión</a><a class="btn o" href="entrenamientos.html">Ver entrenamientos</a></div></div>
+<div class="hint" id="hint">Desliza<i></i></div></div></section>
+<div class="mq" aria-hidden="true"><div><span>Readaptación</span><span>Fuerza</span><span>Entrenamiento personal</span><span>Grupos reducidos</span><span>Cáncer y ejercicio</span><span>Pádel · Fútbol · Baile</span><span>Niños y fuerza</span><span>Lesión y dolor</span><span>Readaptación</span><span>Fuerza</span><span>Entrenamiento personal</span><span>Grupos reducidos</span><span>Cáncer y ejercicio</span><span>Pádel · Fútbol · Baile</span><span>Niños y fuerza</span><span>Lesión y dolor</span></div></div>
+<section><div class="w"><div class="sh"><div class="k rv">Tu objetivo</div><h2 class="rv">¿Para qué vienes?</h2></div>
+<div class="obj">
+<a class="ob rv" href="entrenamientos.html#readaptacion"><span class="n">01</span><div><b>Volver a moverme tras una lesión</b><br><span>Readaptación y trabajo del dolor</span></div><span class="ar">→</span></a>
+<a class="ob rv" href="entrenamientos.html#deporte"><span class="n">02</span><div><b>Rendir más en mi deporte</b><br><span>Programas para pádel, fútbol, baile y más</span></div><span class="ar">→</span></a>
+<a class="ob rv" href="entrenamientos.html#forma"><span class="n">03</span><div><b>Ponerme en forma sin aburrirme</b><br><span>Fuerza, entrenamiento personal y grupos reducidos</span></div><span class="ar">→</span></a>
+</div></div></section>
+<section class="dark"><div class="w story">
+<div><div class="k rv">Una historia real</div><blockquote class="rv" style="margin-top:18px">De costarle caminar a hacer <em>lo que nunca imaginó.</em></blockquote>
+<p class="lead rv" style="margin-top:22px">Una alumna empezó con problemas de rodillas y tobillos y le costaba caminar. Hoy, tras más de tres años con Rubén y Marta, hace actividades que nunca pensó que podría hacer.</p><p class="src rv">Resumen con nuestras palabras de una reseña real de Google.</p></div>
+<div class="steps"><div class="stp rv"><b>01</b><p>Primero, entender tu cuerpo, tus lesiones y lo que quieres conseguir.</p></div><div class="stp rv"><b>02</b><p>Un plan a tu medida, cuidando cada detalle y cada molestia.</p></div><div class="stp rv"><b>03</b><p>Progresar sesión a sesión, en un ambiente donde apetece volver.</p></div></div>
+</div></section>
+<section><div class="w"><div class="sh" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:end"><div><div class="k rv">Opiniones</div><h2 class="rv" style="margin-top:14px">Lo que dicen<br>nuestros alumnos</h2></div><div class="score rv"><b>5,0</b><span class="st5">★★★★★</span><small style="color:var(--mute)">en Google</small></div></div>
+<div class="rvw">
+<div class="card rv"><span class="st5">★★★★★</span><p>Un sitio especial donde disfrutas haciendo ejercicio.</p><small>Sobre el ambiente</small></div>
+<div class="card rv"><span class="st5">★★★★★</span><p>Programas específicos para pádel, fútbol, baile y más.</p><small>Sobre los entrenamientos</small></div>
+<div class="card rv"><span class="st5">★★★★★</span><p>Cuidan cada detalle, también las lesiones.</p><small>Sobre Rubén y Marta</small></div>
+<div class="card rv"><span class="st5">★★★★★</span><p>Muy profesionales y siempre innovando.</p><small>Sobre el centro</small></div>
+</div><p class="src rv" style="color:var(--mute)">Resumen con nuestras palabras de reseñas reales de Google.</p></div></section>
+<section class="cta dark"><div class="w"><div class="k rv">Empieza hoy</div><h2 class="rv">Tu primera sesión es para conocerte.</h2><p class="lead rv">El resto lo construimos juntos, a tu ritmo y con cabeza.</p>
+<div class="row rv"><a class="btn l" href="reservar.html">Reservar primera sesión</a><a class="btn o" href="https://wa.me/34691975980?text=Hola%20Movimental%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20la%20primera%20sesi%C3%B3n." target="_blank" rel="noopener">Escribir por WhatsApp</a></div></div></section></main>
+<footer><div class="w">
+<div><a class="logo" href="index.html">Movi<i style="font-style:normal;color:var(--hot2)">mental</i></a><p style="margin:12px 0 0;max-width:30ch">Entrenamiento personal y readaptación en Los Realejos.</p></div>
+<div><b>Páginas</b><a href="index.html">Inicio</a><a href="entrenamientos.html">Entrenamientos</a><a href="equipo.html">Equipo</a><a href="entrenar-con-cabeza.html">Entrenar con cabeza</a><a href="reservar.html">Reservar</a></div>
+<div><b>Visítanos</b>C/ San Isidro, 57<br>Los Realejos, Tenerife<a href="https://www.google.com/maps/search/?api=1&query=Movimental+Entrenamiento+Los+Realejos&query_place_id=ChIJ8b4qPQF_agwRKtuhfuQ1KsU" target="_blank" rel="noopener" style="color:var(--hot2);margin-top:6px">Cómo llegar →</a></div>
+<div><b>Horario</b>Lunes a viernes<br>7:00 – 11:30 · 16:00 – 21:00<br>Sábados y domingos, cerrado</div>
+<div class="dn">Movimental · 691 97 59 80 · Demo preparada por Impulsa Canarias. No es la web oficial.</div>
+</div></footer>
+<a class="fab" href="https://wa.me/34691975980?text=Hola%20Movimental%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20la%20primera%20sesi%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+<script>
+(function(){var h=document.querySelector('header.nav'),m=document.getElementById('mn');
+function sc(){h.classList.toggle('sc',scrollY>10)}addEventListener('scroll',sc,{passive:true});sc();
+document.getElementById('bg').onclick=function(){m.classList.add('on');m.setAttribute('aria-hidden','false')};
+document.getElementById('mx').onclick=function(){m.classList.remove('on');m.setAttribute('aria-hidden','true')};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv').forEach(function(el){var s=el.parentElement,i=[].indexOf.call(s.children,el);el.style.transitionDelay=Math.min(i,5)*.07+'s';io.observe(el)});})();
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){var sec=document.getElementById('i3'),cv=document.getElementById('cv'),hd=document.querySelector('header.nav');
+var phs=[].slice.call(document.querySelectorAll('.ph3')),pb=document.getElementById('pb'),hint=document.getElementById('hint');
+function onDark(){var r=sec.getBoundingClientRect();hd.classList.toggle('dark',r.bottom>70)}
+var red=matchMedia('(prefers-reduced-motion: reduce)').matches,ok=false,R;
+try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});ok=!!R.getContext()}catch(e){ok=false}
+if(!ok||red||!window.THREE){sec.classList.add('no3d');addEventListener('scroll',onDark,{passive:true});onDark();return}
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(36,1,.1,100);C.position.set(0,.3,7);
+S.add(new THREE.HemisphereLight(0xdfffee,0x0b0f0d,.55));
+var k1=new THREE.DirectionalLight(0xffffff,1.6);k1.position.set(3,4,5);S.add(k1);
+var k2=new THREE.PointLight(0x3cb4a5,3.2,14);k2.position.set(-3.5,1,2);S.add(k2);
+var k3=new THREE.PointLight(0xc9f26b,2.2,12);k3.position.set(3,-1.5,-2.5);S.add(k3);
+var G=new THREE.Group();S.add(G);
+var mat=new THREE.MeshStandardMaterial({color:0x1b2420,roughness:.38,metalness:.72});
+var body=new THREE.Mesh(new THREE.SphereGeometry(1,96,96),mat);body.scale.set(1,.93,1);G.add(body);
+var base=new THREE.Mesh(new THREE.CylinderGeometry(.62,.66,.08,64),mat);base.position.y=-.9;G.add(base);
+var hm=new THREE.MeshStandardMaterial({color:0x222c27,roughness:.3,metalness:.8});
+var arc=new THREE.Mesh(new THREE.TorusGeometry(.6,.12,32,96,Math.PI),hm);arc.position.y=1.05;G.add(arc);
+[-.6,.6].forEach(function(x){var p=new THREE.Mesh(new THREE.CylinderGeometry(.12,.15,.42,32),hm);p.position.set(x,.86,0);G.add(p)});
+var band=new THREE.Mesh(new THREE.TorusGeometry(1.005,.022,16,160),new THREE.MeshStandardMaterial({color:0x2a9d8f,emissive:0x2a9d8f,emissiveIntensity:.9,roughness:.4}));band.rotation.x=Math.PI/2;band.scale.set(1,1,1);band.position.y=.02;G.add(band);
+var ring=new THREE.Mesh(new THREE.TorusGeometry(1.9,.006,8,200),new THREE.MeshBasicMaterial({color:0xc9f26b,transparent:true,opacity:.5}));ring.rotation.x=Math.PI/2.3;S.add(ring);
+var ring2=new THREE.Mesh(new THREE.TorusGeometry(2.4,.004,8,200),new THREE.MeshBasicMaterial({color:0x3cb4a5,transparent:true,opacity:.35}));ring2.rotation.x=Math.PI/1.8;ring2.rotation.y=.4;S.add(ring2);
+var n=420,pg=new THREE.BufferGeometry(),pa=new Float32Array(n*3);for(var i=0;i<n;i++){var r=2.6+Math.random()*4,t=Math.random()*Math.PI*2,u=(Math.random()-.5)*5;pa[i*3]=Math.cos(t)*r;pa[i*3+1]=u;pa[i*3+2]=Math.sin(t)*r-1}
+pg.setAttribute('position',new THREE.BufferAttribute(pa,3));var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0x9fd9cf,size:.025,transparent:true,opacity:.7}));S.add(pts);
+var P=0,Pt=0,mx=0,my=0,W=0,H=0;
+function size(){var r=cv.getBoundingClientRect();W=r.width;H=r.height;R.setSize(W,H,false);C.aspect=W/H;C.updateProjectionMatrix()}
+function prog(){var r=sec.getBoundingClientRect(),t=sec.offsetHeight-innerHeight;Pt=Math.min(1,Math.max(0,-r.top/t));onDark()}
+addEventListener('resize',function(){size();prog()});addEventListener('scroll',prog,{passive:true});
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+size();prog();
+function E(a){return a<.5?2*a*a:1-Math.pow(-2*a+2,2)/2}
+var vis=true;new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(sec);
+var clock=new THREE.Clock();
+(function loop(){requestAnimationFrame(loop);if(!vis)return;var tm=clock.getElapsedTime();P+=(Pt-P)*.08;
+var narrow=W<700,e=E(P);
+G.rotation.y=tm*.25+P*Math.PI*2.4+mx*.4;G.rotation.x=Math.sin(tm*.6)*.06+my*.2+(P>.34&&P<.66?.25:0)*Math.sin((P-.34)/.32*Math.PI);
+G.rotation.z=Math.sin(tm*.4)*.04;
+var x=narrow?0:(P<.34?1.5:P<.66?-1.5+(.66-P)*0:1.4);var tx=narrow?0:[1.55,-1.6,1.45][P<.34?0:P<.66?1:2];
+G.position.x+=(tx-G.position.x)*.06;var ty=narrow?.95:.1;G.position.y+=((ty+Math.sin(tm*1.1)*.06)-G.position.y)*.08;
+var s=narrow?.78:1;G.scale.setScalar(s*(1+Math.sin(P*Math.PI)*.12));
+C.position.z=7-e*1.6;C.position.y=.3+Math.sin(P*Math.PI)*.4;C.lookAt(0,narrow?.6:0,0);
+ring.rotation.z=tm*.2+P*2;ring2.rotation.z=-tm*.15-P*1.5;ring.position.copy(G.position);ring2.position.copy(G.position);
+pts.rotation.y=tm*.03+P*.8;k2.position.x=-3.5+Math.sin(tm*.5)*1;
+R.render(S,C);
+pb.style.width=(P*100)+'%';hint.style.opacity=P>.04?0:1;
+phs.forEach(function(el){var a=+el.dataset.a,b=+el.dataset.b;el.classList.toggle('on',P>=a&&P<b)});})();
+})();
+</script></body></html>
