@@ -124,8 +124,8 @@ G.rotation.y=tm*.25+P*Math.PI*2.4+mx*.4;G.rotation.x=Math.sin(tm*.6)*.06+my*.2+(
 G.rotation.z=Math.sin(tm*.4)*.04;
 var x=narrow?0:(P<.34?1.5:P<.66?-1.5+(.66-P)*0:1.4);var tx=narrow?0:[1.95,1.75,1.95][P<.34?0:P<.66?1:2];
 G.position.x+=(tx-G.position.x)*.06;var ty=narrow?1.35:.1;G.position.y+=((ty+Math.sin(tm*1.1)*.06)-G.position.y)*.08;
-var s=narrow?.6:1;G.scale.setScalar(s*(1+Math.sin(P*Math.PI)*(narrow?.05:.12)));
-C.position.z=7-e*1.6;C.position.y=.3+Math.sin(P*Math.PI)*.4;C.lookAt(0,narrow?.5:0,0);
+var s=narrow?.6:1;G.scale.setScalar(s*(1+Math.sin(P*Math.PI)*(narrow?.04:.04)));
+C.position.z=7-e*.7;C.position.y=.3+Math.sin(P*Math.PI)*.4;C.lookAt(0,narrow?.5:0,0);
 ring.rotation.z=tm*.2+P*2;ring2.rotation.z=-tm*.15-P*1.5;ring.position.copy(G.position);ring2.position.copy(G.position);
 pts.rotation.y=tm*.03+P*.8;k2.position.x=-3.5+Math.sin(tm*.5)*1;
 R.render(S,C);
