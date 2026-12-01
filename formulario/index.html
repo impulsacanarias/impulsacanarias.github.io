@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#15212b">
+<title>Cuéntenos su proyecto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f4ee;--card:#fff;--ink:#15212b;--muted:#5f6b75;--line:#e5ded2;--soft:#efe9df;--lava:#e8572a;--teal:#25998e;--deep:#15212b;
+--d:"Fraunces",Georgia,serif;--b:"Inter",system-ui,-apple-system,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--b);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--deep)}
+.w{max-width:720px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+h1,h2{font-family:var(--d);margin:0;letter-spacing:-.015em;line-height:1.05;text-wrap:balance}
+em{font-style:italic;color:var(--lava)}
+.hero{background:var(--deep);color:#fff;padding-block:calc(28px + env(safe-area-inset-top,0px)) 40px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(232,87,42,.45),transparent 70%)}
+.brand{font:800 18px var(--d);position:relative;z-index:1}.brand span{color:var(--lava)}
+.hero h1{font-size:clamp(34px,8.5vw,56px);font-weight:800;margin-top:30px;position:relative;z-index:1}
+.hero p{color:#cfdbe3;margin:14px 0 0;max-width:46ch;position:relative;z-index:1}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(247,244,238,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .w{display:flex;align-items:center;gap:14px;padding-block:12px}
+.prog{flex:1;height:6px;border-radius:9px;background:var(--soft);overflow:hidden}.prog b{display:block;height:100%;width:20%;background:var(--lava);transition:width .45s}
+.stp{font:600 13px var(--b);color:var(--muted);white-space:nowrap}
+main{padding-block:28px 60px}
+.step{display:none;animation:in .45s ease}.step.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.k{font:700 11.5px var(--b);letter-spacing:.18em;text-transform:uppercase;color:var(--lava)}
+.step h2{font-size:clamp(28px,6.5vw,40px);font-weight:800;margin:8px 0 6px}
+.step>p{color:var(--muted);margin:0 0 22px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:12px}
+.q>label,.q>.lb{display:block;font:700 15px var(--b);margin-bottom:4px}
+.q small{display:block;color:var(--muted);font-size:13px;margin-bottom:12px}
+input[type=text],textarea{width:100%;font:400 16px var(--b);color:var(--ink);background:#fbfaf7;border:1px solid var(--line);border-radius:12px;padding:12px 14px;outline:none}
+input[type=text]:focus,textarea:focus{border-color:var(--lava);background:#fff}
+textarea{min-height:88px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:99px;padding:9px 14px;font:600 14px var(--b);cursor:pointer;transition:all .2s}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.styles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.sty{border:2px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;transition:border-color .2s,transform .2s}
+.sty[aria-pressed=true]{border-color:var(--lava);transform:translateY(-2px)}
+.sty i{display:block;height:74px;position:relative}
+.sty i::before,.sty i::after{content:"";position:absolute;left:12px;border-radius:4px}
+.sty i::before{top:16px;width:60%;height:10px;background:var(--a)}.sty i::after{top:34px;width:38%;height:8px;background:var(--c);opacity:.7}
+.sty span{display:block;padding:10px 12px;font:600 13.5px var(--b)}
+.cols{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.col{display:flex;align-items:center;gap:10px;font:600 14px var(--b)}
+input[type=color]{width:46px;height:46px;border:1px solid var(--line);border-radius:12px;padding:3px;background:#fff;cursor:pointer}
+.nav{display:flex;gap:10px;margin-top:22px}
+.btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;border-radius:14px;font:700 15.5px var(--b);border:0;cursor:pointer;text-decoration:none;transition:transform .2s,background .2s}
+.btn svg{width:20px;height:20px}
+.pri{background:var(--lava);color:#fff}.pri:hover{transform:translateY(-2px)}
+.sec{background:transparent;color:var(--ink);border:1.5px solid var(--line);flex:0 0 auto;padding:0 18px}
+.wa{background:#1fa855;color:#fff}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;white-space:pre-wrap;font:14px/1.6 var(--b);color:var(--ink);max-height:52svh;overflow:auto}
+.note{color:var(--muted);font-size:13px;margin-top:10px}
+.ok{display:none;margin-top:10px;color:var(--teal);font:600 14px var(--b)}
+footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px calc(24px + env(safe-area-inset-bottom,0px))}
+@media (prefers-reduced-motion:reduce){.step{animation:none}}
+</style>
+</head>
+<body>
+
+
+<header class="hero"><div class="w">
+  <div class="brand">Impulsa<span>Canarias</span></div>
+  <h1>Cuéntenos cómo quiere <em>su web y sus redes</em></h1>
+  <p>Cinco minutos. Así lo hacemos a su medida desde el primer día. No hay respuestas incorrectas: si algo no lo tiene claro, déjelo en blanco.</p>
+</div></header>
+
+<div class="bar"><div class="w"><div class="prog"><b id="pb"></b></div><span class="stp" id="st">Paso 1 de 5</span></div></div>
+
+<main class="w">
+<form id="f" novalidate>
+
+<section class="step on" data-s="1">
+  <div class="k">Paso 1 · Su negocio</div><h2>Empecemos por lo básico</h2><p>Para saber con quién hablamos y qué quiere conseguir.</p>
+  <div class="q"><label for="neg">Nombre del negocio</label><input type="text" id="neg" data-k="Negocio" autocomplete="organization"></div>
+  <div class="q"><label for="per">Su nombre</label><input type="text" id="per" data-k="Contacto" autocomplete="name"></div>
+  <div class="q"><div class="lb">¿Qué quiere conseguir?</div><small>Puede marcar varias.</small>
+    <div class="chips" data-k="Objetivos" data-multi><button type="button" class="chip">Más clientes</button><button type="button" class="chip">Darnos a conocer</button><button type="button" class="chip">Más reservas o citas</button><button type="button" class="chip">Una imagen más profesional</button><button type="button" class="chip">Fidelizar a los clientes actuales</button><button type="button" class="chip">Atraer otro tipo de cliente</button></div></div>
+  <div class="q"><label for="cli">¿Cómo es su cliente ideal?</label><small>Edad, qué busca, de dónde viene…</small><textarea id="cli" data-k="Cliente ideal"></textarea></div>
+</section>
+
+<section class="step" data-s="2">
+  <div class="k">Paso 2 · La web</div><h2>¿Cómo se la imagina?</h2><p>Elija el estilo que más le guste. Lo afinamos juntos después.</p>
+  <div class="q"><div class="lb">Estilo</div><small>Elija uno.</small>
+    <div class="styles" data-k="Estilo de web">
+      <button type="button" class="sty" style="--a:#fff;--c:#e8572a"><i style="background:#16181c"></i><span>Moderno y oscuro</span></button>
+      <button type="button" class="sty" style="--a:#16181c;--c:#9aa3ab"><i style="background:#f5f5f2"></i><span>Claro y minimalista</span></button>
+      <button type="button" class="sty" style="--a:#5b3a24;--c:#c98b5a"><i style="background:#efe3d3"></i><span>Cálido y cercano</span></button>
+      <button type="button" class="sty" style="--a:#fff;--c:#d7ff3a"><i style="background:#0f4c81"></i><span>Deportivo y enérgico</span></button>
+      <button type="button" class="sty" style="--a:#e2c98f;--c:#f3ede2"><i style="background:#1c1a17"></i><span>Elegante y premium</span></button>
+      <button type="button" class="sty" style="--a:#15212b;--c:#25998e"><i style="background:#e7f3f1"></i><span>Natural y saludable</span></button>
+    </div></div>
+  <div class="q"><div class="lb">Colores</div><small>Elija dos o marque que usemos los de su logo.</small>
+    <div class="cols"><label class="col"><input type="color" id="c1" value="#15212b">Principal</label><label class="col"><input type="color" id="c2" value="#e8572a">Acento</label></div>
+    <div class="chips" data-k="Colores del logo" style="margin-top:12px"><button type="button" class="chip">Usen los colores de mi logo</button></div></div>
+  <div class="q"><div class="lb">¿Qué secciones quiere?</div><small>Marque todas las que necesite.</small>
+    <div class="chips" data-k="Secciones" data-multi><button type="button" class="chip">Servicios</button><button type="button" class="chip">Precios</button><button type="button" class="chip">Equipo</button><button type="button" class="chip">Horario y ubicación</button><button type="button" class="chip">Reservas por WhatsApp</button><button type="button" class="chip">Galería de fotos</button><button type="button" class="chip">Opiniones de clientes</button><button type="button" class="chip">Antes y después</button><button type="button" class="chip">Preguntas frecuentes</button><button type="button" class="chip">Blog o consejos</button><button type="button" class="chip">Tienda online</button></div></div>
+  <div class="q"><label for="wref">Webs que le gusten</label><small>De cualquier sector. Pegue los enlaces o diga el nombre.</small><textarea id="wref" data-k="Webs de referencia"></textarea></div>
+  <div class="q"><label for="wno">Lo que NO quiere en su web</label><textarea id="wno" data-k="No quiere en la web"></textarea></div>
+</section>
+
+<section class="step" data-s="3">
+  <div class="k">Paso 3 · Las redes</div><h2>¿Cómo quiere que se vean sus redes?</h2><p>Para que el contenido suene a ustedes desde el primer post.</p>
+  <div class="q"><div class="lb">¿En qué redes?</div><div class="chips" data-k="Redes" data-multi><button type="button" class="chip">Instagram</button><button type="button" class="chip">TikTok</button><button type="button" class="chip">Facebook</button><button type="button" class="chip">Google (ficha)</button><button type="button" class="chip">YouTube</button></div></div>
+  <div class="q"><div class="lb">¿Qué tipo de contenido prefiere?</div><div class="chips" data-k="Formatos" data-multi><button type="button" class="chip">Reels / vídeos cortos</button><button type="button" class="chip">Carruseles</button><button type="button" class="chip">Fotos</button><button type="button" class="chip">Historias</button><button type="button" class="chip">Vídeos largos</button></div></div>
+  <div class="q"><div class="lb">¿Quiere salir en cámara?</div><div class="chips" data-k="Salir en cámara"><button type="button" class="chip">Sí, sin problema</button><button type="button" class="chip">A veces</button><button type="button" class="chip">Prefiero que salga el equipo</button><button type="button" class="chip">No, solo el negocio</button></div></div>
+  <div class="q"><div class="lb">Tono</div><small>Puede marcar varios.</small><div class="chips" data-k="Tono" data-multi><button type="button" class="chip">Cercano</button><button type="button" class="chip">Profesional</button><button type="button" class="chip">Divertido</button><button type="button" class="chip">Educativo</button><button type="button" class="chip">Inspirador</button><button type="button" class="chip">Elegante</button></div></div>
+  <div class="q"><label for="tem">Temas que le gustaría tratar</label><textarea id="tem" data-k="Temas a tratar"></textarea></div>
+  <div class="q"><label for="evi">Temas que prefiere evitar</label><textarea id="evi" data-k="Temas a evitar"></textarea></div>
+  <div class="q"><label for="cue">Cuentas que le gusten</label><small>Pueden ser de su sector o de otro. Ponga el @.</small><textarea id="cue" data-k="Cuentas de referencia"></textarea></div>
+</section>
+
+<section class="step" data-s="4">
+  <div class="k">Paso 4 · Detalles</div><h2>Lo último</h2><p>Para ajustar la propuesta a lo que necesita de verdad.</p>
+  <div class="q"><div class="lb">¿Qué le interesa más?</div><div class="chips" data-k="Le interesa"><button type="button" class="chip">Solo redes</button><button type="button" class="chip">Solo web</button><button type="button" class="chip">Web y redes</button><button type="button" class="chip">Todavía no lo sé</button></div></div>
+  <div class="q"><div class="lb">Presupuesto mensual aproximado</div><div class="chips" data-k="Presupuesto"><button type="button" class="chip">Menos de 200 €</button><button type="button" class="chip">200 – 350 €</button><button type="button" class="chip">350 – 600 €</button><button type="button" class="chip">Más de 600 €</button><button type="button" class="chip">Prefiero hablarlo</button></div></div>
+  <div class="q"><div class="lb">¿Cuándo le gustaría empezar?</div><div class="chips" data-k="Inicio"><button type="button" class="chip">Lo antes posible</button><button type="button" class="chip">Este mes</button><button type="button" class="chip">El mes que viene</button><button type="button" class="chip">Sin prisa</button></div></div>
+  <div class="q"><label for="com">¿Algo más que debamos saber?</label><textarea id="com" data-k="Comentarios"></textarea></div>
+</section>
+
+<section class="step" data-s="5">
+  <div class="k">Paso 5 · Enviar</div><h2>¡Listo! Revise y envíe</h2><p>Se abrirá WhatsApp con sus respuestas escritas. Solo tiene que pulsar enviar.</p>
+  <div class="sum" id="sum"></div>
+  <div class="nav" style="flex-direction:column">
+    <a class="btn wa" id="send" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>Enviar por WhatsApp</a>
+    <button class="btn sec" id="copy" type="button" style="flex:1">Copiar respuestas</button>
+  </div>
+  <div class="ok" id="ok">Copiado. Péguelo en un mensaje a Impulsa Canarias.</div>
+  <p class="note">Si WhatsApp no se abre, copie sus respuestas y envíelas al <b>636 42 01 60</b>.</p>
+</section>
+
+<div class="nav" id="nav"><button class="btn sec" type="button" id="back">Atrás</button><button class="btn pri" type="button" id="next">Siguiente</button></div>
+</form>
+</main>
+<footer>Impulsa Canarias · Adam Farrington · Sus respuestas solo las ve Impulsa.</footer>
+
+<script>
+(function(){
+var NUM='34636420160',cur=1,N=5,steps=document.querySelectorAll('.step'),KEY='impulsa-brief';
+document.querySelectorAll('[data-k] .chip, [data-k] .sty').forEach(function(b){b.setAttribute('aria-pressed','false')});
+document.querySelectorAll('[data-k].chips,[data-k].styles').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.sty');if(!b)return;var on=b.getAttribute('aria-pressed')==='true';if(!g.hasAttribute('data-multi'))g.querySelectorAll('.chip,.sty').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed',on?'false':'true');save()})});
+function collect(){var o=[];
+  document.querySelectorAll('[data-k]').forEach(function(el){var k=el.getAttribute('data-k'),v='';
+    if(el.matches('input,textarea'))v=el.value.trim();else v=[].map.call(el.querySelectorAll('[aria-pressed=true]'),function(b){return b.textContent.trim()}).join(', ');
+    if(v)o.push([k,v]);
+    if(k==='Colores del logo'&&!v)o.push(['Colores elegidos',document.getElementById('c1').value+' y '+document.getElementById('c2').value]);});
+  return o}
+function text(){var o=collect(),neg=(o.filter(function(x){return x[0]==='Negocio'})[0]||[])[1]||'mi negocio';
+  return 'Hola Impulsa Canarias, les mando cómo queremos la web y las redes de '+neg+':\n\n'+o.map(function(x){return '• '+x[0]+': '+x[1]}).join('\n')}
+function save(){try{var d={};document.querySelectorAll('input,textarea').forEach(function(el){if(el.id)d[el.id]=el.value});d._chips=[].map.call(document.querySelectorAll('[aria-pressed=true]'),function(b){var g=b.parentElement;return [g.getAttribute('data-k'),b.textContent.trim()]});localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
+function load(){try{var d=JSON.parse(localStorage.getItem(KEY)||'null');if(!d)return;Object.keys(d).forEach(function(id){var el=document.getElementById(id);if(el&&id!=='_chips')el.value=d[id]});(d._chips||[]).forEach(function(c){var g=document.querySelector('[data-k="'+c[0]+'"]');if(!g)return;g.querySelectorAll('.chip,.sty').forEach(function(b){if(b.textContent.trim()===c[1])b.setAttribute('aria-pressed','true')})})}catch(e){}}
+document.getElementById('f').addEventListener('input',save);load();
+function show(n){cur=n;steps.forEach(function(s){s.classList.toggle('on',+s.dataset.s===n)});document.getElementById('pb').style.width=(n/N*100)+'%';document.getElementById('st').textContent='Paso '+n+' de '+N;
+  document.getElementById('back').style.visibility=n===1?'hidden':'visible';document.getElementById('nav').style.display=n===N?'none':'flex';
+  if(n===N){var t=text();document.getElementById('sum').textContent=t;document.getElementById('send').href='https://wa.me/'+NUM+'?text='+encodeURIComponent(t)}
+  scrollTo({top:document.querySelector('main').offsetTop-70,behavior:'smooth'})}
+document.getElementById('next').addEventListener('click',function(){if(cur<N)show(cur+1)});
+document.getElementById('back').addEventListener('click',function(){if(cur>1)show(cur-1)});
+var lastNav=document.createElement('div');lastNav.className='nav';lastNav.innerHTML='<button class="btn sec" type="button" style="flex:1">Volver a editar</button>';document.querySelector('[data-s="5"]').appendChild(lastNav);lastNav.firstChild.addEventListener('click',function(){show(4)});
+document.getElementById('copy').addEventListener('click',function(){var t=text(),ok=document.getElementById('ok');
+  function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('sum'));var s=getSelection();s.removeAllRanges();s.addRange(r);ok.textContent='Texto seleccionado: cópielo y envíelo a Impulsa Canarias.';ok.style.display='block'}
+  try{navigator.clipboard.writeText(t).then(function(){ok.style.display='block'},sel)}catch(e){sel()}});
+show(1);
+})();
+</script>
+
+</body>
+</html>
