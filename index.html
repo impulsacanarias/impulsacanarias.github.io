@@ -375,7 +375,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <p class="ih-caps ih-b"><span><i>Más clientes</i></span><span><i>para tu negocio,</i></span><span><i><em>cada mes</em></i></span></p>
       <p class="ih-txt ih-c"><span class="ghost">Redes, web y captación en un solo sistema. Tu web y tu ficha de Google, listas en 7 días.</span><span class="live" aria-hidden="true"></span></p>
       <p class="ih-txt ih-d"><span class="ghost">Precio fundador para los 15 primeros negocios, y un informe con números reales cada mes.</span><span class="live" aria-hidden="true"></span></p>
-      <div class="ih-cta"><a class="btn" href="#contacto">Pide tu auditoría gratis →</a><a class="btn ghost" href="#planes">Ver planes</a><a class="founder-pill" href="#fundadores"><span class="seats-text">Quedan 15 plazas de cliente fundador</span> →</a></div>
+      <div class="ih-cta"><a class="btn" href="#contacto">Pide tu auditoría gratis →</a><a class="btn ghost" href="#planes">Ver planes</a><a class="founder-pill" href="#fundadores"><span class="seats-text">Quedan 14 de 15 plazas de cliente fundador</span> →</a></div>
     </div>
   </div>
 </section>
@@ -442,7 +442,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h2 class="title">Precios claros, sin sorpresas.</h2>
     <p class="lead">Cuota mensual fija y permanencia de solo 3 meses. Si no ves resultados, no sigues.</p>
     <div class="seatbar">
-      <div><b>Precio fundador</b><br><span class="seats-text">Quedan 15 plazas de cliente fundador</span></div>
+      <div><b>Precio fundador</b><br><span class="seats-text">Quedan 14 de 15 plazas de cliente fundador</span></div>
       <div class="dots" aria-hidden="true"></div>
     </div>
     <div class="free-month"><b>El tercer mes, gratis</b>Contrata cualquier plan por 3 meses y el tercero corre de nuestra cuenta. Tiempo de sobra para ver resultados antes de pagar un mes completo más.</div>
@@ -528,7 +528,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="founders" id="fundadores">
   <div class="wrap reveal">
     <p class="eyebrow">Clientes fundadores</p>
-    <span class="seats seats-text">Quedan 15 plazas</span>
+    <span class="seats seats-text">Quedan 14 plazas</span>
     <h2 class="title">Los primeros, al mejor precio. Para siempre.</h2>
     <p class="lead">Los 15 primeros negocios que confíen en nosotros pagan el precio fundador y sin alta (o con media alta en Máximo Impulso). Cuando subamos los precios, el tuyo se queda igual mientras sigas con nosotros.</p>
     <div class="tbl">
@@ -614,7 +614,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <script>
 /* Plazas de cliente fundador que quedan: cambia solo este número */
-const PLAZAS_TOTALES=15, PLAZAS_LIBRES=15;
+const PLAZAS_TOTALES=15, PLAZAS_LIBRES=14;
 document.querySelectorAll('.seats-text').forEach(el=>{
   el.textContent = PLAZAS_LIBRES>0
     ? (el.classList.contains('seats') ? 'Quedan '+PLAZAS_LIBRES+(PLAZAS_LIBRES===1?' plaza':' plazas') : 'Quedan '+PLAZAS_LIBRES+' de '+PLAZAS_TOTALES+' plazas de cliente fundador')
