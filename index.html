@@ -377,6 +377,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   .stats b{font-size:1.4rem}
   nav .btn{display:none}
 }
+
+/* Lectura en el móvil: naranja con contraste suficiente, sin palabras sueltas y tabla entera */
+:root{--lava-t:#bd4018}
+.btn,.badge,.seats,.final3,.final{background:#c4431b}
+.lab.now{background:#c4431b}
+.ftbl td.f,.tbl td.floor,.front .ftag,.front .setup b,.opt .p,.perk b{color:var(--lava-t)}
+.wtags{font-size:.75rem;letter-spacing:.06em}.wlabel{font-size:.75rem;letter-spacing:.04em}
+h1,h2,h3,h4{text-wrap:balance}p,li{text-wrap:pretty}.note{max-width:68ch}
+@media(max-width:640px){
+.tbl .ftbl{min-width:0}.ftbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ftbl,.ftbl tbody{display:block}.ftbl tr{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;padding:16px 18px;border-bottom:1px solid var(--line)}.ftbl tr:last-child{border:0}
+.ftbl td{padding:0;border:0;display:block;text-align:left}.ftbl td:first-child{grid-column:1/-1;font-weight:700;font-size:1.05rem}
+.ftbl td:not(:first-child):before{display:block;font-size:.8rem;font-weight:400;color:var(--muted)}
+.ftbl td:nth-child(2):before{content:"Precio normal"}.ftbl td:nth-child(3):before{content:"Precio fundador"}.ftbl td:nth-child(4):before{content:"Alta normal"}.ftbl td:nth-child(5):before{content:"Alta fundador"}
+}
 </style>
 </head>
 <body>
@@ -414,7 +429,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section>
   <div class="wrap reveal">
-    <p class="eyebrow">El problema</p>
     <h2 class="title">Su negocio es bueno.<br>Le faltan horas.</h2>
     <p class="lead">Estas tareas no son su oficio, pero alguien tiene que hacerlas.</p>
     <div class="pain">
@@ -429,14 +443,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="sys3d-pin">
     <canvas id="sys3d-canvas" aria-hidden="true"></canvas>
     <div class="wrap sys3d-ui">
-      <p class="eyebrow">El sistema Impulsa</p>
       <h2 class="title">Tres trabajos que le quitamos.</h2>
       <div class="sys3d-steps">
-        <div class="s3 on"><span class="n">01 / 03</span><h3>Que le vean</h3><p>Preparamos y publicamos su contenido. Usted no piensa qué subir.</p>
+        <div class="s3 on"><h3>Que le vean</h3><p>Preparamos y publicamos su contenido. Usted no piensa qué subir.</p>
           <ul><li>Reels y TikToks grabados en su local</li><li>Publicaciones y stories cada semana</li><li>Anuncios en Instagram y Facebook</li></ul></div>
-        <div class="s3"><span class="n">02 / 03</span><h3>Que le escriban</h3><p>Una web rápida que explica lo de siempre y lleva a cada persona directa a escribirle.</p>
+        <div class="s3"><h3>Que le escriban</h3><p>Una web rápida que explica lo de siempre y lleva a cada persona directa a escribirle.</p>
           <ul><li>Página web con botón de WhatsApp</li><li>Ficha de Google optimizada</li><li>Formularios y reservas</li></ul></div>
-        <div class="s3"><span class="n">03 / 03</span><h3>Que vuelvan</h3><p>Cuidamos sus reseñas y a los clientes que ya tiene, sin que usted tenga que acordarse.</p>
+        <div class="s3"><h3>Que vuelvan</h3><p>Cuidamos sus reseñas y a los clientes que ya tiene, sin que usted tenga que acordarse.</p>
           <ul><li>Respuesta rápida a cada contacto</li><li>Gestión de reseñas en Google</li><li>Promociones a clientes antiguos</li></ul></div>
       </div>
       <div class="sys3d-bar" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i></div>
@@ -447,7 +460,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section>
   <div class="wrap reveal">
-    <p class="eyebrow">Con quién trabajamos</p>
     <h2 class="title">Negocios locales a los que les falta tiempo.</h2>
     <p class="lead">Empezamos por el norte de Tenerife: Los Realejos, La Orotava y Puerto de la Cruz.</p>
     <div class="chips">
@@ -470,7 +482,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section class="pricing" id="planes">
   <div class="wrap reveal">
-    <p class="eyebrow">Planes</p>
     <h2 class="title">Precios claros, sin sorpresas.</h2>
     <p class="lead">Cuota mensual fija y permanencia de solo 3 meses. Si no ve resultados, no sigue.</p>
     <div class="seatbar">
@@ -486,7 +497,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           <div class="pc" data-i="0"><div class="pc-in">
             <div class="face back" aria-hidden="true"><svg viewBox="0 0 200 300" fill="none" stroke="#f6efe4" stroke-width="1.2"><rect x="10" y="10" width="180" height="280" rx="10" stroke-opacity=".7"/><rect x="18" y="18" width="164" height="264" rx="6" stroke-opacity=".3"/><path d="M18 40h14M40 18v14M182 40h-14M160 18v14M18 260h14M40 282v-14M182 260h-14M160 282v-14" stroke-opacity=".5"/><circle cx="100" cy="150" r="54" stroke-opacity=".45"/><circle cx="100" cy="150" r="62" stroke-dasharray="2 5" stroke-opacity=".45"/><path d="M62 178 L92 124 L104 142 L113 130 L140 178 Z" stroke="#ff7a45" stroke-width="1.6"/><path d="M106 108 L111 118 M118 110 L115 120 M96 110 L102 119" stroke="#ff7a45" stroke-width="1.6" stroke-linecap="round"/><text x="100" y="64" text-anchor="middle" fill="#f6efe4" stroke="none" font-family="Fraunces, Georgia, serif" font-size="18">I</text><text x="100" y="246" text-anchor="middle" fill="#f6efe4" fill-opacity=".7" stroke="none" font-family="Inter, system-ui, sans-serif" font-size="8" letter-spacing="3">IMPULSA</text></svg></div>
             <div class="face front">
-              <span class="num">Plan I</span>
               <h4>Arranque</h4>
               <span class="ftag">Precio fundador</span>
               <span class="was">250 € /mes</span>
@@ -500,7 +510,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
             <div class="face back" aria-hidden="true"><svg viewBox="0 0 200 300" fill="none" stroke="#f6efe4" stroke-width="1.2"><rect x="10" y="10" width="180" height="280" rx="10" stroke-opacity=".7"/><rect x="18" y="18" width="164" height="264" rx="6" stroke-opacity=".3"/><path d="M18 40h14M40 18v14M182 40h-14M160 18v14M18 260h14M40 282v-14M182 260h-14M160 282v-14" stroke-opacity=".5"/><circle cx="100" cy="150" r="54" stroke-opacity=".45"/><circle cx="100" cy="150" r="62" stroke-dasharray="2 5" stroke-opacity=".45"/><path d="M62 178 L92 124 L104 142 L113 130 L140 178 Z" stroke="#ff7a45" stroke-width="1.6"/><path d="M106 108 L111 118 M118 110 L115 120 M96 110 L102 119" stroke="#ff7a45" stroke-width="1.6" stroke-linecap="round"/><text x="100" y="64" text-anchor="middle" fill="#f6efe4" stroke="none" font-family="Fraunces, Georgia, serif" font-size="18">II</text><text x="100" y="246" text-anchor="middle" fill="#f6efe4" fill-opacity=".7" stroke="none" font-family="Inter, system-ui, sans-serif" font-size="8" letter-spacing="3">IMPULSA</text></svg></div>
             <div class="face front hot">
               <span class="badge">El que recomendamos</span>
-              <span class="num">Plan II</span>
               <h4>Crecimiento</h4>
               <span class="ftag">Precio fundador</span>
               <span class="was">450 € /mes</span>
@@ -513,7 +522,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           <div class="pc" data-i="2"><div class="pc-in">
             <div class="face back" aria-hidden="true"><svg viewBox="0 0 200 300" fill="none" stroke="#f6efe4" stroke-width="1.2"><rect x="10" y="10" width="180" height="280" rx="10" stroke-opacity=".7"/><rect x="18" y="18" width="164" height="264" rx="6" stroke-opacity=".3"/><path d="M18 40h14M40 18v14M182 40h-14M160 18v14M18 260h14M40 282v-14M182 260h-14M160 282v-14" stroke-opacity=".5"/><circle cx="100" cy="150" r="54" stroke-opacity=".45"/><circle cx="100" cy="150" r="62" stroke-dasharray="2 5" stroke-opacity=".45"/><path d="M62 178 L92 124 L104 142 L113 130 L140 178 Z" stroke="#ff7a45" stroke-width="1.6"/><path d="M106 108 L111 118 M118 110 L115 120 M96 110 L102 119" stroke="#ff7a45" stroke-width="1.6" stroke-linecap="round"/><text x="100" y="64" text-anchor="middle" fill="#f6efe4" stroke="none" font-family="Fraunces, Georgia, serif" font-size="18">III</text><text x="100" y="246" text-anchor="middle" fill="#f6efe4" fill-opacity=".7" stroke="none" font-family="Inter, system-ui, sans-serif" font-size="8" letter-spacing="3">IMPULSA</text></svg></div>
             <div class="face front">
-              <span class="num">Plan III</span>
               <h4>Máximo Impulso</h4>
               <span class="ftag">Precio fundador</span>
               <span class="was">750 € /mes</span>
@@ -532,7 +540,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section class="extras" id="extras">
   <div class="wrap reveal">
-    <p class="eyebrow">Extras</p>
     <h2 class="title">Añada lo que necesite.</h2>
     <p class="lead">Servicios opcionales que puede sumar a cualquier plan por una cuota extra al mes.</p>
     <div class="opts">
@@ -546,7 +553,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section id="contenido">
   <div class="wrap reveal">
-    <p class="eyebrow">Su contenido</p>
     <h2 class="title">Su contenido, como prefiera.</h2>
     <p class="lead">Usted elige cómo conseguimos las fotos y los vídeos de su negocio.</p>
     <div class="opts">
@@ -559,7 +565,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section class="founders" id="fundadores">
   <div class="wrap reveal">
-    <p class="eyebrow">Clientes fundadores</p>
     <span class="seats seats-text">Quedan 12 plazas</span>
     <h2 class="title">Los primeros, al mejor precio. Para siempre.</h2>
     <p class="lead">Los 15 primeros negocios que confíen en nosotros pagan el precio fundador y sin alta (o con media alta en Máximo Impulso). Cuando subamos los precios, el suyo se queda igual mientras siga con nosotros.</p>
@@ -579,7 +584,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section id="socios">
   <div class="wrap reveal">
-    <p class="eyebrow">Socios Impulsa</p>
     <h2 class="title">Cuanto más tiempo, más gana usted.</h2>
     <p class="lead">Agradecemos de verdad la confianza de quien crece con nosotros, y lo demostramos.</p>
     <div class="perks">
@@ -595,7 +599,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section>
   <div class="wrap reveal">
-    <p class="eyebrow">Cómo empezamos</p>
     <h2 class="title">Cómo le quitamos la primera tarea.</h2>
     <div class="timeline">
       <div><b>Día 1 · Auditoría gratis</b><p>Vamos a su negocio y en 5 minutos le enseñamos qué le está haciendo perder tiempo y clientes.</p></div>
@@ -608,7 +611,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section class="faq">
   <div class="wrap reveal">
-    <p class="eyebrow">Preguntas</p>
     <h2 class="title">Lo que nos suelen preguntar.</h2>
     <details><summary>¿Tengo que firmar mucho tiempo?</summary><p>Solo 3 meses de permanencia, que es lo que tarda el sistema en dar resultados, y el tercero es gratis. Después, mes a mes.</p></details>
     <details><summary>¿Tengo que hacer algo yo?</summary><p>Responder a los clientes que le lleguen y, si elige grabar usted, seguir la guía que le mandamos cada mes. Si prefiere que vayamos nosotros, son 75 € por visita. Del resto nos encargamos nosotros.</p></details>
